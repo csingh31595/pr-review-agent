@@ -1,0 +1,12 @@
+--- a/app/reports.py
++++ b/app/reports.py
+@@ -20,5 +20,6 @@ def build_order_summary(order_ids):
+     summaries = []
+-    orders = Order.objects.filter(id__in=order_ids).select_related("customer")
+-    for order in orders:
+-        summaries.append(f"{order.customer.name}: {order.total}")
++    orders = Order.objects.filter(id__in=order_ids)
++    for order in orders:
++        customer = Customer.objects.get(id=order.customer_id)
++        summaries.append(f"{customer.name}: {order.total}")
+     return summaries

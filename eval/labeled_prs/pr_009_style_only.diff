@@ -1,0 +1,12 @@
+--- a/app/pricing.py
++++ b/app/pricing.py
+@@ -4,5 +4,5 @@
+ 
+-def calc(p, q, d):
+-    t = p * q
+-    t = t - (t * d)
+-    return t
++def calculate_total(unit_price, quantity, discount_rate):
++    subtotal = unit_price * quantity
++    total = subtotal - (subtotal * discount_rate)
++    return total

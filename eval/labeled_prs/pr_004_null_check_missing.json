@@ -1,0 +1,12 @@
+{
+  "pr_id": "pr_004_null_check_missing",
+  "description": "Removes the None/is_active guard on promo_code, which is nullable on the order model.",
+  "should_block_merge": true,
+  "expected_findings": [
+    {
+      "file": "app/billing.py",
+      "line": 11,
+      "category": "correctness"
+    }
+  ]
+}

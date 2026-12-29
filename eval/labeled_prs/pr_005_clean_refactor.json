@@ -1,0 +1,6 @@
+{
+  "pr_id": "pr_005_clean_refactor",
+  "description": "Adds unicode normalization to slugify before the existing regex cleanup. Correct, well-scoped change, nothing to flag.",
+  "should_block_merge": false,
+  "expected_findings": []
+}

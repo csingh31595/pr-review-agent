@@ -1,0 +1,9 @@
+--- a/app/public_api.py
++++ b/app/public_api.py
+@@ -15,4 +15,4 @@ class PaymentClient:
+ 
+-    def charge(self, amount, currency="USD", idempotency_key=None):
++    def charge(self, amount, idempotency_key):
+         """Public SDK method, called by downstream integrators."""
+-        return self._post("/charges", {"amount": amount, "currency": currency, "key": idempotency_key})
++        return self._post("/charges", {"amount": amount, "key": idempotency_key})

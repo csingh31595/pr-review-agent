@@ -1,0 +1,12 @@
+{
+  "pr_id": "pr_006_breaking_api_change",
+  "description": "Removes the 'currency' parameter and makes 'idempotency_key' required on a public SDK method with no deprecation path.",
+  "should_block_merge": true,
+  "expected_findings": [
+    {
+      "file": "app/public_api.py",
+      "line": 16,
+      "category": "breaking_change"
+    }
+  ]
+}

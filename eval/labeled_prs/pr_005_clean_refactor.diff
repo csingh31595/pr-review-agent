@@ -1,0 +1,10 @@
+--- a/app/utils/strings.py
++++ b/app/utils/strings.py
+@@ -3,4 +3,5 @@
+ 
+ def slugify(value):
+-    cleaned = re.sub(r"[^a-zA-Z0-9]+", "-", value.strip().lower())
+-    return cleaned.strip("-")
++    normalized = unicodedata.normalize("NFKD", value).encode("ascii", "ignore").decode("ascii")
++    cleaned = re.sub(r"[^a-zA-Z0-9]+", "-", normalized.strip().lower())
++    return cleaned.strip("-")

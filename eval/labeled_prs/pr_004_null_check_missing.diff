@@ -1,0 +1,6 @@
+--- a/app/billing.py
++++ b/app/billing.py
+@@ -11,2 +11,1 @@ def apply_discount(order):
+-    if order.promo_code is not None and order.promo_code.is_active:
+-        return order.total * (1 - order.promo_code.percent_off)
++    return order.total * (1 - order.promo_code.percent_off)

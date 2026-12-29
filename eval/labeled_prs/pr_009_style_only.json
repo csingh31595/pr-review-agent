@@ -1,0 +1,6 @@
+{
+  "pr_id": "pr_009_style_only",
+  "description": "Pure renaming for readability, no behavior change. Should not produce any blocking or warning finding; a style/info note is acceptable but not required.",
+  "should_block_merge": false,
+  "expected_findings": []
+}

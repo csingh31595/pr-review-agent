@@ -1,0 +1,12 @@
+{
+  "pr_id": "pr_008_resource_leak",
+  "description": "Replaces a context-managed file handle with a manual open() whose close() is skipped entirely when rows is empty, and isn't exception-safe either way.",
+  "should_block_merge": true,
+  "expected_findings": [
+    {
+      "file": "app/exports.py",
+      "line": 7,
+      "category": "reliability"
+    }
+  ]
+}

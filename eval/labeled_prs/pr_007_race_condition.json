@@ -1,0 +1,8 @@
+{
+  "pr_id": "pr_007_race_condition",
+  "description": "Removes the lock around a check-then-act stock reservation, reintroducing a race between concurrent reserve() calls.",
+  "should_block_merge": true,
+  "expected_findings": [
+    {"file": "app/inventory.py", "line": 20, "category": "correctness"}
+  ]
+}

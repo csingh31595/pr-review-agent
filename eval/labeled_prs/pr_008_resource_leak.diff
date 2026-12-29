@@ -1,0 +1,11 @@
+--- a/app/exports.py
++++ b/app/exports.py
+@@ -7,3 +7,5 @@ def export_report(path, rows):
+-    with open(path, "w") as f:
+-        for row in rows:
+-            f.write(row.to_csv() + "\n")
++    f = open(path, "w")
++    for row in rows:
++        f.write(row.to_csv() + "\n")
++    if rows:
++        f.close()

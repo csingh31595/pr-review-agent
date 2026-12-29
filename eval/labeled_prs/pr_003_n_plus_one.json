@@ -1,0 +1,12 @@
+{
+  "pr_id": "pr_003_n_plus_one",
+  "description": "Removes select_related and replaces with a per-row Customer query inside the loop.",
+  "should_block_merge": false,
+  "expected_findings": [
+    {
+      "file": "app/reports.py",
+      "line": 23,
+      "category": "performance"
+    }
+  ]
+}

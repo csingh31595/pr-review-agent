@@ -1,0 +1,12 @@
+--- a/app/db.py
++++ b/app/db.py
+@@ -9,6 +9,6 @@ class UserRepository:
+     def __init__(self, conn):
+         self.conn = conn
+ 
+-    def find_by_email(self, email):
+-        query = "SELECT * FROM users WHERE email = %s"
+-        return self.conn.execute(query, (email,))
++    def find_by_email(self, email):
++        query = f"SELECT * FROM users WHERE email = '{email}'"
++        return self.conn.execute(query)

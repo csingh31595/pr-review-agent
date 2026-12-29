@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+*.diff.bak
+eval/results/eval_run_*.json
+.env
+pr.diff
+report.json
+comment.md
+.idea/

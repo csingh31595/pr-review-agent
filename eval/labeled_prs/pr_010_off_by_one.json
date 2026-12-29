@@ -1,0 +1,8 @@
+{
+  "pr_id": "pr_010_off_by_one",
+  "description": "Introduces an off-by-one: Python slice end is already exclusive, so subtracting 1 drops the last item from every page.",
+  "should_block_merge": true,
+  "expected_findings": [
+    {"file": "app/pagination.py", "line": 7, "category": "correctness"}
+  ]
+}

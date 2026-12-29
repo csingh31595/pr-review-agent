@@ -1,0 +1,12 @@
+{
+  "pr_id": "pr_001_sql_injection",
+  "description": "Replaces parameterized query with f-string interpolation of user-controlled email.",
+  "should_block_merge": true,
+  "expected_findings": [
+    {
+      "file": "app/db.py",
+      "line": 13,
+      "category": "security"
+    }
+  ]
+}
